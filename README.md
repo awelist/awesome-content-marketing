@@ -38,6 +38,7 @@
 - **[Jasper](https://www.jasper.ai/)** - AI-powered content generation for blog posts, ads, and more.
 - **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
 - **[Lumen5](https://www.lumen5.com/)** - A platform for turning blog posts into engaging videos.
+- **[Kling AI](https://kling.ai/)** - An AI video and image generation studio with an official OAuth 2.1 MCP server for content marketing visuals and motion clips.
 
 ## Content Distribution Platforms
 
