@@ -30,6 +30,7 @@
 - **[What is Content Marketing?](https://en.wikipedia.org/wiki/Content_marketing)** - An overview of content marketing and its significance.
 - **[Content Marketing Institute](https://contentmarketinginstitute.com/)** - Industry-leading resources, research, and insights on content marketing.
 - **[HubSpot Content Marketing Blog](https://blog.hubspot.com/marketing)** - Articles and tips for improving content marketing strategies.
+- [IMBA Wallet CPA Affiliate Program](https://cpa.imbawallet.com/) - Direct advertiser monetization for tech, travel, AI, and crypto creators offering 40% Lifetime Revenue Share across virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with S2S postbacks and $50 min USDT TRC-20 payouts.
 
 ## Content Creation Tools
 
