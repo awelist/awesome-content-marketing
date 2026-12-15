@@ -54,6 +54,7 @@
 - **[Surfer SEO](https://surferseo.com/)** - A tool for optimizing content based on data-driven recommendations.
 - **[Ahrefs](https://ahrefs.com/)** - A suite of tools for content marketing and SEO.
 - **[AnswerThePublic](https://answerthepublic.com/)** - A tool for finding popular content topics and questions.
+- **[MaxGrowth](https://maxgrowth.ai/en/services/geo.html)** - Managed Generative Engine Optimization (GEO) service and empirical AI search visibility research for content teams.
 
 ## Analytics and Tracking
 
