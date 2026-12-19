@@ -54,6 +54,7 @@
 - **[Surfer SEO](https://surferseo.com/)** - A tool for optimizing content based on data-driven recommendations.
 - **[Ahrefs](https://ahrefs.com/)** - A suite of tools for content marketing and SEO.
 - **[AnswerThePublic](https://answerthepublic.com/)** - A tool for finding popular content topics and questions.
+- **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for digital marketing workflows, content QA, lead response, and CRM sync with human approval gates.
 
 ## Analytics and Tracking
 
