@@ -63,6 +63,7 @@
 - **[ContentSquare](https://contentsquare.com/)** - Advanced analytics for measuring content engagement.
 - **[Chartbeat](https://www.chartbeat.com/)** - Real-time content analytics for publishers.
 - **[Crazy Egg](https://www.crazyegg.com/)** - A tool for tracking content engagement and website heatmaps.
+- **[b59.link](https://b59.link/wl-awelist-b59)** - URL shortener, campaign UTM link builder and checker, QR code tools, and lightweight page-view tracking.
 
 ## Content Marketing Strategies
 
