@@ -77,6 +77,7 @@
 - **[Content Marketing Framework](https://contentmarketinginstitute.com/framework/)** - A guide to building a content marketing strategy.
 - **[A/B Testing for Content](https://www.optimizely.com/optimization-glossary/a-b-testing/)** - Tips for testing headlines, CTAs, and more.
 - **[Email and Content Marketing Integration](https://www.mailchimp.com/resources/email-content-marketing/)** - How to align your email and content marketing efforts.
+- **[Measuring AI Referral Traffic](https://vaneform.com/guides/measure-ai-referral-traffic)** - A worked GA4 example for comparing visits from AI assistants with sessions that led to a key event.
 - **[SEO for Content Marketing](https://moz.com/beginners-guide-to-seo)** - A guide to optimizing your content for search engines.
 - **[Content Distribution Tactics](https://blog.hubspot.com/marketing/content-distribution-strategy)** - How to effectively share your content across platforms.
 
