@@ -55,6 +55,7 @@
 - **[Surfer SEO](https://surferseo.com/)** - A tool for optimizing content based on data-driven recommendations.
 - **[Ahrefs](https://ahrefs.com/)** - A suite of tools for content marketing and SEO.
 - **[AnswerThePublic](https://answerthepublic.com/)** - A tool for finding popular content topics and questions.
+- **[Seonix](https://seonix.ai/)** - A tool that audits a website, researches keywords, and writes and publishes SEO articles on a schedule to WordPress, Shopify, Webflow, Ghost, or Wix.
 
 ## Analytics and Tracking
 
