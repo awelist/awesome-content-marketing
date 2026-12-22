@@ -36,6 +36,7 @@
 - **[Canva](https://www.canva.com/)** - A design tool for creating visuals, infographics, and social media content.
 - **[Grammarly](https://www.grammarly.com/)** - A writing assistant for improving grammar, tone, and readability.
 - **[Jasper](https://www.jasper.ai/)** - AI-powered content generation for blog posts, ads, and more.
+- **[SpokesX](https://www.spokesx.com/)** - An AI spokesperson video creation and marketing workspace combining brand spaces, reusable virtual actors, script-driven or prompt-based short-form video generation, and human pre-publish review.
 - **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
 - **[Lumen5](https://www.lumen5.com/)** - A platform for turning blog posts into engaging videos.
 - **[Orkas](https://orkas.ai/agents/content-writer/)** - A desktop AI workspace with a writing agent for drafting articles, newsletters, and social posts from supplied material and a brief.
