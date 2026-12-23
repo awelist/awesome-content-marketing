@@ -47,6 +47,7 @@
 - **[LinkedIn Articles](https://www.linkedin.com/)** - A professional platform for distributing thought leadership content.
 - **[Buffer](https://buffer.com/)** - A tool for scheduling and sharing content on social media.
 - **[Hootsuite](https://hootsuite.com/)** - A social media management tool for distributing and tracking content.
+- **[Skryvo](https://skryvo.ai/)** - A tool for writing, scheduling and publishing social posts and blog articles, with an approval step before anything goes out.
 
 ## SEO and Content Optimization
 
