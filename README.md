@@ -39,6 +39,7 @@
 - **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
 - **[Lumen5](https://www.lumen5.com/)** - A platform for turning blog posts into engaging videos.
 - **[Orkas](https://orkas.ai/agents/content-writer/)** - A desktop AI workspace with a writing agent for drafting articles, newsletters, and social posts from supplied material and a brief.
+- **[Autotouch AI](https://www.autotouch.ai/)** - AI-first B2B sales engagement platform with Research Tables and multichannel email/LinkedIn outreach drafting surfaced for human-in-the-loop approval before it goes out.
 
 ## Content Distribution Platforms
 
