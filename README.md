@@ -55,6 +55,7 @@
 - **[Surfer SEO](https://surferseo.com/)** - A tool for optimizing content based on data-driven recommendations.
 - **[Ahrefs](https://ahrefs.com/)** - A suite of tools for content marketing and SEO.
 - **[AnswerThePublic](https://answerthepublic.com/)** - A tool for finding popular content topics and questions.
+- **[BirchSeek](https://birchseek.com/)** - A tool that writes SEO articles from Search Console data and the pages that rank today, checks each claim against its source, and waits for approval before it publishes.
 
 ## Analytics and Tracking
 
