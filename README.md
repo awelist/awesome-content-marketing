@@ -55,6 +55,7 @@
 - **[Surfer SEO](https://surferseo.com/)** - A tool for optimizing content based on data-driven recommendations.
 - **[Ahrefs](https://ahrefs.com/)** - A suite of tools for content marketing and SEO.
 - **[AnswerThePublic](https://answerthepublic.com/)** - A tool for finding popular content topics and questions.
+- **[QueryMint](https://querymint.pages.dev/)** - A browser-only Google Search Console CSV analyzer for identifying striking-distance keywords, keyword cannibalization, CTR opportunities, and content decay without uploading data.
 
 ## Analytics and Tracking
 
