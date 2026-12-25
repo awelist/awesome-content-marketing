@@ -55,6 +55,7 @@
 - **[Surfer SEO](https://surferseo.com/)** - A tool for optimizing content based on data-driven recommendations.
 - **[Ahrefs](https://ahrefs.com/)** - A suite of tools for content marketing and SEO.
 - **[AnswerThePublic](https://answerthepublic.com/)** - A tool for finding popular content topics and questions.
+- **[Geordy](https://geordy.ai/)** - A tool for keeping clean, current copies of a site's pages for AI tools, and tracking which AI crawlers fetch them and which AI answers link to the site.
 
 ## Analytics and Tracking
 
