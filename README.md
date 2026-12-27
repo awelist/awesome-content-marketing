@@ -39,6 +39,7 @@
 - **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
 - **[Lumen5](https://www.lumen5.com/)** - A platform for turning blog posts into engaging videos.
 - **[Orkas](https://orkas.ai/agents/content-writer/)** - A desktop AI workspace with a writing agent for drafting articles, newsletters, and social posts from supplied material and a brief.
+- **[YouMind](https://youmind.com/)** - An AI learning and creation workspace to research, script, and organize work for YouTube, TikTok, Instagram, LinkedIn, X, and Threads.
 
 ## Content Distribution Platforms
 
