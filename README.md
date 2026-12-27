@@ -33,6 +33,7 @@
 
 ## Content Creation Tools
 
+- **[Best IG Captions Instagram Hashtag Generator](https://bestigcaptions.com/instagram-hashtag-generator/)** - Generates copy-and-paste Instagram hashtag sets by category, keyword, and set size for social content planning.
 - **[Canva](https://www.canva.com/)** - A design tool for creating visuals, infographics, and social media content.
 - **[Grammarly](https://www.grammarly.com/)** - A writing assistant for improving grammar, tone, and readability.
 - **[Jasper](https://www.jasper.ai/)** - AI-powered content generation for blog posts, ads, and more.
