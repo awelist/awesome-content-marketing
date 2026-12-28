@@ -48,6 +48,7 @@
 - **[LinkedIn Articles](https://www.linkedin.com/)** - A professional platform for distributing thought leadership content.
 - **[Buffer](https://buffer.com/)** - A tool for scheduling and sharing content on social media.
 - **[Hootsuite](https://hootsuite.com/)** - A social media management tool for distributing and tracking content.
+- **[Overdrive Lab Agent](https://overdrivelab.com/agents)** - Draft social posts, review them, and schedule approved posts for connected brand accounts from a compatible AI assistant.
 
 ## SEO and Content Optimization
 
