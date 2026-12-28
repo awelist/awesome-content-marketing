@@ -35,6 +35,7 @@
 
 - **[Best IG Captions Instagram Hashtag Generator](https://bestigcaptions.com/instagram-hashtag-generator/)** - Generates copy-and-paste Instagram hashtag sets by category, keyword, and set size for social content planning.
 - **[Canva](https://www.canva.com/)** - A design tool for creating visuals, infographics, and social media content.
+- **[Cotton](https://www.heycotton.app/for/content-marketers)** - An AI assistant in Chrome that finds topics from the questions real people ask, gathers research with sources, and prepares drafts and correctly sized pictures; posts are scheduled once you approve.
 - **[Grammarly](https://www.grammarly.com/)** - A writing assistant for improving grammar, tone, and readability.
 - **[Jasper](https://www.jasper.ai/)** - AI-powered content generation for blog posts, ads, and more.
 - **[Hemingway Editor](https://hemingwayapp.com/)** - A tool to improve the clarity and readability of your content.
