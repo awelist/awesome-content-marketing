@@ -44,6 +44,7 @@
 - [LinkedIn Articles](https://www.linkedin.com/) — A professional platform for distributing thought leadership content.
 - [Buffer](https://buffer.com/) — A tool for scheduling and sharing content on social media.
 - [Hootsuite](https://hootsuite.com/) — A social media management tool for distributing and tracking content.
+- [Warmr](https://warmr.pt-pro.ch/en/) – Social media publishing platform for scheduling, approving, and publishing content across Instagram, TikTok, LinkedIn, and YouTube, with a shared calendar, media library, analytics, automated replies, and MCP integration for AI assistants.
 
 ## SEO and Content Optimization
 
